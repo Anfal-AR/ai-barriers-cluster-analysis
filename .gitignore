@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data files (if sensitive)
+# data/raw/
+
+# JASP files (large)
+*.jasp
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Generated figures (optional - uncomment if you want to regenerate)
+# visualizations/figures/*.png
+# visualizations/figures/*.svg

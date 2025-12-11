@@ -1,0 +1,16 @@
+# Python Dependencies for Visualization Scripts
+# AI Implementation Barriers Study
+
+# Data manipulation
+pandas>=1.5.0
+numpy>=1.24.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Optional: For network visualizations
+# networkx>=3.0  # Alternative network library if needed
+
+# Development
+jupyter>=1.0.0  # For interactive exploration

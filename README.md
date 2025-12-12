@@ -4,12 +4,53 @@
 ![Status](https://img.shields.io/badge/status-published-success)
 ![Analysis](https://img.shields.io/badge/analysis-JASP-blue)
 ![Visualization](https://img.shields.io/badge/visualization-Python-yellow)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0003--7450--8907-A6CE39.svg)](https://orcid.org/0009-0003-7450-8907)
 
 ## Overview
 
 This repository contains the analysis materials for a published research study examining AI implementation barriers among K-12 educators in Jordan. Using person-centered analytical approaches, this study identifies distinct educator constraint profiles that challenge traditional assumptions about barrier accumulation in educational technology implementation.
 
 **Key Finding**: Implementation barriers don't accumulate additively—educators facing cost constraints have 71% lower odds of simultaneously reporting skill deficits (φ=-.246, p<.001), revealing distinct subpopulations requiring differentiated support strategies.
+
+---
+
+## 🔗 Complete Research Series
+
+This is **Paper 1** of a three-paper research series examining AI adoption among K-12 educators in Jordan (N=189).
+
+| Paper | Title | Methods | Repository | DOI |
+|:-----:|-------|---------|------------|-----|
+| **1** | **Hierarchical Cluster Analysis of AI Implementation Constraints** | Hierarchical Cluster Analysis, Chi-Square, Phi Coefficients | **This Repository** | [10.5281/zenodo.17519099](https://doi.org/10.5281/zenodo.17519099) |
+| 2 | Factors Predicting AI Tool Adoption Among K-12 Educators | Random Forest, Logistic Regression | [rf-perception-dominance](https://github.com/YOUR-USERNAME/rf-perception-dominance) | [10.5281/zenodo.17519155](https://doi.org/10.5281/zenodo.17519155) |
+| 3 | Analyzing the Gap Between AI Adoption and Advocacy | Ordinal Regression, Mediation Analysis | [ordinal-mediation-advocacy](https://github.com/YOUR-USERNAME/ordinal-mediation-advocacy) | [10.5281/zenodo.17519209](https://doi.org/10.5281/zenodo.17519209) |
+
+### How the Papers Connect
+
+```
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                         SAME SAMPLE: N=189 K-12 Educators                   │
+└─────────────────────────────────────────────────────────────────────────────┘
+                                      │
+          ┌───────────────────────────┼───────────────────────────┐
+          │                           │                           │
+          ▼                           ▼                           ▼
+   ┌─────────────┐           ┌─────────────┐           ┌─────────────┐
+   │   PAPER 1   │           │   PAPER 2   │           │   PAPER 3   │
+   │  (This Repo)│           │             │           │             │
+   ├─────────────┤           ├─────────────┤           ├─────────────┤
+   │ WHO faces   │           │ WHAT drives │           │ WHY do some │
+   │ which       │──────────►│ adoption?   │──────────►│ advocate?   │
+   │ barriers?   │           │             │           │             │
+   ├─────────────┤           ├─────────────┤           ├─────────────┤
+   │ • 8 cluster │           │ • Perception│           │ • 77.7%     │
+   │   profiles  │           │   dominance │           │   mediated  │
+   │ • Cost-Skill│           │ • 92.3%     │           │ • Student   │
+   │   inverse   │           │   accuracy  │           │   effects   │
+   │   (φ=-.246) │           │             │           │   primary   │
+   └─────────────┘           └─────────────┘           └─────────────┘
+```
+
+---
 
 ## Publication
 
@@ -20,10 +61,15 @@ This repository contains the analysis materials for a published research study e
 **DOI**: [10.5281/zenodo.17519099](https://doi.org/10.5281/zenodo.17519099)
 
 **Citation**:
-```
-Rababah, A. (2025). Hierarchical Cluster Analysis of AI Implementation Constraints: 
-Uncovering Heterogeneous Barrier Patterns in Education. 
-https://doi.org/10.5281/zenodo.17519099
+```bibtex
+@article{rababah2025cluster,
+  title={Hierarchical Cluster Analysis of AI Implementation Constraints: 
+         Uncovering Heterogeneous Barrier Patterns in Education},
+  author={Rababah, Anfal},
+  journal={Zenodo},
+  year={2025},
+  doi={10.5281/zenodo.17519099}
+}
 ```
 
 ## Research Questions
@@ -195,12 +241,6 @@ The findings support **differentiated intervention strategies**:
 - Self-reported measures
 - Geographic concentration (single Jordanian city)
 - Small sample sizes in some clusters (n=2-4)
-
-## Related Work
-
-This is part of a research series on educational technology implementation:
-- [Paper 2: Coming soon]
-- [Paper 3: Coming soon]
 
 ## Contact
 
